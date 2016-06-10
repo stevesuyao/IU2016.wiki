@@ -61,9 +61,15 @@ View Folder: We will not use this to build our front-end page.
 
 
 
-## Rewrite REST API
+## How to rewrite REST API
 
 Please read https://github.com/hantsy/angularjs-cakephp-sample/wiki/2-rest-api
+
+## API List
+
+1. Read stars: http://52.23.91.16/cake/Stars
+
+   Restful: http://52.23.91.16/cake/Stars.json
 
 
 
