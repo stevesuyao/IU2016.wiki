@@ -3,7 +3,9 @@ Welcome to the IU2016 wiki!
 **1. Server info:**
 
 address: 52.23.91.16
+
 port: 22
+
 username: ubuntu
 
 Please use [PuTTY](www.putty.org) to remotely access server console.
@@ -15,11 +17,17 @@ Project Repository location is /var/www/html/cake/app
 **2. FTP info:**
 
 You can use [WinSCP](winscp.net) or other ftp client.
+
 File protocol: SFTP
+
 Host Name: 52.23.91.16
+
 Port： 22
+
 User name: ubuntu
+
 Private key file for authentication is .ppk file. 
+
 
 **3. Database info:**
 
