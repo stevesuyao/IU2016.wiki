@@ -72,4 +72,11 @@ Please read https://github.com/hantsy/angularjs-cakephp-sample/wiki/2-rest-api
    Restful: http://52.23.91.16/cake/Stars.json
 
 
+##Todo List:
+1. File upload and storage: manage user files on server
 
+2. Reward system:  sign tasks to user and give rewards
+
+3. Content privacy setting: 
+
+4. Rocket controller
